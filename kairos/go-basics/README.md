@@ -8,18 +8,15 @@ How do Go values move through a struct, a slice, a loop, and small functions?
 
 ## Run
 
-From this directory:
+With Go 1.22 or later, run these commands from this directory.
 
 ```bash
 go run .
 go test ./...
 ```
 
-From the repository root:
-
-```bash
-pnpm kairo run go-basics
-```
+The sample prints `status: 2/3 topics complete`. The tests check the
+status for empty, partial, and completed study plans.
 
 ## Read in this order
 

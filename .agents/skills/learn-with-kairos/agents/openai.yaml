@@ -1,4 +1,4 @@
 interface:
   display_name: "Learn With Kairos"
-  short_description: "Find or build the right runnable kairo to learn."
-  default_prompt: "Use $learn-with-kairos to find an existing kairo or build the smallest one for this topic."
+  short_description: "Learn through small, standalone coding demos."
+  default_prompt: "Use $learn-with-kairos to explain this topic with an existing demo or create a small standalone one."
